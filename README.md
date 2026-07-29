@@ -40,7 +40,9 @@ Important columns include:
 - Claim Date
 - Claim Amount
 - Claim Status
+
 Definitions:
+
 - Premium amount - The amount that insurance company charges a client or a customer basically the amount collected by the client or the customer
 - Coverage amount - The total risk covered amount that was provided by the insurance company to the client
 - Claim number - so corresponding to each one of the policy available in the dataset, a claim was raised by a given customer
